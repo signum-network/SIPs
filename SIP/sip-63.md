@@ -3,7 +3,7 @@ sip: 63
 title: NFT ownership registry
 description: A registry contract that makes the owners of SRC-40 NFTs readable on-chain
 author: ohager
-discussions-to: <to be created>
+discussions-to: https://github.com/signum-network/SIPs/issues/113
 status: Draft
 type: Standard
 category: SRC
@@ -167,6 +167,8 @@ Costs, without transaction fees:
 | Unchanged entry, per NFT | 0.10 |
 
 A full batch of 60 new NFTs costs 16.42 SIGNA on mainnet. The other values were measured in a simulator.
+
+The project files for [SmartC Studio](https://smartc-studio.signum-network.dev/) and instructions to import, verify and deploy the contract are in [SRC/src-63](../SRC/src-63/README.md).
 
 Source code in SmartC:
 
