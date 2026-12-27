@@ -110,5 +110,6 @@ Describes a Signum design issue, or provides general guidelines or information t
 | [60](./SIP/sip-60.md )       | Standard| Core     | Transferable smart contract ownership      | Draft|no|
 | [61](./SIP/sip-61.md )       | Standard| Core     | Smart contract alarm                       | Draft|no|
 | [62](./SIP/sip-62.md )       | Standard| Core     | Strong random numbers for smart contracts  | Draft|no|
+| [63](./SIP/sip-63.md )       | Standard| SRC      | NFT ownership registry                     | Draft|yes|
 
 
